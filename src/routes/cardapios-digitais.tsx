@@ -49,8 +49,8 @@ function CardapiosDigitais() {
           <div className="relative mx-auto max-w-sm">
             <div className="glow-orange absolute inset-0 opacity-60" />
             <img
-              src="/images/cardapio-lij-pizzaria.jpg"
-              alt="Cardápio digital de pizzaria exibido em um smartphone sobre uma mesa clara"
+              src="https://bitehq.com/_next/image?q=70&url=%2F_next%2Fstatic%2Fmedia%2Fmainpage-first-section-image-2.11a30a32.jpg&w=1920"
+              alt="Cliente visualizando no celular um cardápio digital com opções de pizzas, ao lado de uma pizza real"
               width={420}
               height={421}
               fetchPriority="high"
