@@ -50,7 +50,7 @@ export function Footer() {
       </div>
       <div className="border-t border-border">
         <p className="mx-auto max-w-7xl px-5 py-6 text-xs text-muted-foreground lg:px-8">
-          © {new Date().getFullYear()} Lukas Tráfego Pro. Todos os direitos reservados.
+          © {new Date().getFullYear()} Jeri Tráfego. Todos os direitos reservados.
         </p>
       </div>
     </footer>
