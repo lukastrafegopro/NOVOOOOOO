@@ -11,7 +11,6 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
-import { FloatingWhatsApp } from "../components/site/FloatingWhatsApp";
 import { Footer } from "../components/site/Footer";
 import { Header } from "../components/site/Header";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -145,7 +144,6 @@ function RootComponent() {
         <Outlet />
       </main>
       <Footer />
-      <FloatingWhatsApp />
     </QueryClientProvider>
   );
 }
