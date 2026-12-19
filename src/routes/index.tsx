@@ -8,9 +8,9 @@ import { Button } from "@/components/ui/button";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Jeri Tráfego | Estratégia digital para negócios que querem crescer" },
+      { title: "Lukas Tráfego Pro | Estratégia digital para negócios que querem crescer" },
       { name: "description", content: "Tráfego pago, sites profissionais e cardápios digitais. Estratégia e execução para transformar presença digital em oportunidades reais." },
-      { property: "og:title", content: "Jeri Tráfego | Estratégia digital" },
+      { property: "og:title", content: "Lukas Tráfego Pro | Estratégia digital" },
       { property: "og:description", content: "Marketing digital com estratégia, clareza e foco no crescimento do seu negócio." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -55,13 +55,13 @@ function Index() {
           </div>
           <div className="hero-editorial relative">
             <div className="hero-image-frame">
-              <img src="/images/sites-profissionais.svg" alt="Exemplo de site profissional em diferentes telas" />
+              <img src="https://www.zilliondesign.co.uk/assets/website-pHCKdQJS.jpg" alt="Exemplo de site profissional em diferentes telas" />
             </div>
             <div className="hero-note">
               <span className="hero-note-icon"><BarChart3 className="size-5" /></span>
               <div><strong>Presença digital</strong><span>Planejada para gerar oportunidades.</span></div>
             </div>
-            <span className="hero-index">JERI / 01</span>
+            <span className="hero-index">LUKAS / 01</span>
           </div>
         </div>
         <div className="hero-bottom"><div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-5 lg:px-8"><span className="text-xs font-semibold tracking-[.18em] text-muted-foreground uppercase">O digital trabalhando pelo seu negócio</span><span className="text-sm text-muted-foreground">Planejamento <b className="mx-2 text-gold">/</b> Criação <b className="mx-2 text-gold">/</b> Performance</span></div></div>
