@@ -30,13 +30,13 @@ import { Button } from "@/components/ui/button";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Lukas Tráfego Pro — Tráfego pago, cardápios digitais e sites" },
+      { title: "Jeri Tráfego — Tráfego pago, cardápios digitais e sites" },
       {
         name: "description",
         content:
           "Gestão de tráfego pago com Google Ads e Meta Ads, cardápios digitais para delivery e criação de sites profissionais. Solicite seu orçamento pelo WhatsApp.",
       },
-      { property: "og:title", content: "Lukas Tráfego Pro — Marketing digital que gera clientes" },
+      { property: "og:title", content: "Jeri Tráfego — Marketing digital que gera clientes" },
       {
         property: "og:description",
         content:
@@ -248,7 +248,7 @@ function Index() {
 
       <Section className="pt-0 lg:pt-0">
         <SectionHeading
-          eyebrow="Por que a Lukas Tráfego Pro"
+          eyebrow="Por que a Jeri Tráfego"
           title="Estratégia, clareza e foco no que importa"
         />
         <FeatureGrid
