@@ -15,8 +15,8 @@ import { WhatsAppCta } from "./WhatsAppCta";
 
 export function Eyebrow({ children }: { children: ReactNode }) {
   return (
-    <span className="inline-flex items-center gap-2 rounded-full border border-gold/30 bg-gold/10 px-4 py-1.5 text-xs font-semibold tracking-widest text-gold uppercase">
-      <span className="bg-brand-gradient size-1.5 rounded-full" />
+    <span className="inline-flex items-center gap-2 text-[10px] font-extrabold tracking-[.18em] text-[#9a7938] uppercase">
+      <span className="h-[2px] w-6 bg-[#c59a3b]" />
       {children}
     </span>
   );
@@ -78,9 +78,7 @@ export function PageHero({
   visual: ReactNode;
 }) {
   return (
-    <section className="relative overflow-hidden px-5 pt-32 pb-20 lg:px-8 lg:pt-44 lg:pb-28">
-      <div className="bg-grid-fade absolute inset-0" />
-      <div className="glow-gold absolute -top-24 left-1/4 size-96 opacity-30" />
+    <section className="subpage-hero relative overflow-hidden px-5 pt-32 pb-20 lg:px-8 lg:pt-40 lg:pb-24">
       <div className="relative mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-[1.05fr_1fr]">
         <div>
           <Eyebrow>{eyebrow}</Eyebrow>
@@ -111,7 +109,7 @@ export function FeatureGrid({ items, columns = 3 }: { items: Feature[]; columns?
     >
       {items.map(({ icon: Icon, title, text }, i) => (
         <Reveal key={title} delay={i * 70}>
-          <article className="card-premium group h-full rounded-3xl p-7 transition-transform duration-300 hover:-translate-y-1.5">
+          <article className="card-premium group h-full rounded-none p-7 transition-colors duration-300 hover:border-[#c59a3b]">
             <span className="bg-brand-gradient flex size-12 items-center justify-center rounded-2xl text-primary-foreground shadow-glow">
               <Icon className="size-6" />
             </span>
@@ -130,7 +128,7 @@ export function Steps({ items }: { items: { title: string; text: string }[] }) {
       {items.map((step, i) => (
         <li key={step.title}>
           <Reveal delay={i * 90} className="h-full">
-            <div className="relative h-full rounded-3xl border border-border bg-surface/50 p-7">
+            <div className="relative h-full border-t border-border bg-transparent p-7">
               <span className="text-brand-gradient font-display text-5xl font-extrabold">
                 {String(i + 1).padStart(2, "0")}
               </span>
@@ -152,7 +150,7 @@ export function Faq({ items }: { items: { q: string; a: string }[] }) {
           <AccordionItem
             key={item.q}
             value={item.q}
-            className="card-premium rounded-2xl border px-6"
+            className="card-premium rounded-none border px-6"
           >
             <AccordionTrigger className="py-5 text-left font-display text-base font-semibold hover:no-underline">
               {item.q}
@@ -181,9 +179,7 @@ export function CtaBand({
   return (
     <section className="px-5 pb-24 lg:px-8 lg:pb-32">
       <Reveal className="mx-auto max-w-7xl">
-        <div className="card-premium relative overflow-hidden rounded-[2.5rem] px-7 py-16 text-center sm:px-14 lg:py-20">
-          <div className="glow-orange absolute -right-20 -bottom-28 size-96 opacity-60" />
-          <div className="glow-gold absolute -top-28 -left-20 size-96 opacity-40" />
+        <div className="relative overflow-hidden bg-[#14263e] px-7 py-16 text-center text-white sm:px-14 lg:py-20">
           <div className="relative mx-auto max-w-2xl">
             <h2 className="text-3xl leading-tight font-extrabold text-balance sm:text-4xl lg:text-5xl">
               {title}
