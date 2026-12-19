@@ -51,8 +51,8 @@ function CardapiosDigitais() {
             <img
               src="/images/cardapio-lij-pizzaria.jpg"
               alt="Cardápio digital de pizzaria exibido em um smartphone sobre uma mesa clara"
-              width={1152}
-              height={1440}
+              width={420}
+              height={421}
               fetchPriority="high"
               className="animate-float-slow relative rounded-[2rem] border border-border shadow-card"
             />
