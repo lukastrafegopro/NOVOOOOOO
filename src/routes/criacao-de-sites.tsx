@@ -14,13 +14,13 @@ import {
 export const Route = createFileRoute("/criacao-de-sites")({
   head: () => ({
     meta: [
-      { title: "Criação de Sites Profissionais | Jeri Tráfego" },
+      { title: "Criação de Sites Profissionais | Lukas Tráfego Pro" },
       {
         name: "description",
         content:
           "Desenvolvimento de sites profissionais para qualquer nicho: design sob medida, rápido, responsivo e focado em gerar contatos pelo WhatsApp.",
       },
-      { property: "og:title", content: "Criação de Sites Profissionais | Jeri Tráfego" },
+      { property: "og:title", content: "Criação de Sites Profissionais | Lukas Tráfego Pro" },
       {
         property: "og:description",
         content: "Sites modernos e rápidos, feitos para transformar visitantes em clientes.",
@@ -60,7 +60,7 @@ function CriacaoDeSites() {
           <div className="relative">
             <div className="glow-gold absolute inset-0 opacity-50" />
             <img
-              src="/images/sites-profissionais.svg"
+              src="https://www.zilliondesign.co.uk/assets/website-pHCKdQJS.jpg"
               alt="Notebook e celular exibindo um site profissional moderno"
               width={1472}
               height={1104}
