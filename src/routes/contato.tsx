@@ -9,13 +9,13 @@ import { WHATSAPP_DISPLAY } from "@/lib/whatsapp";
 export const Route = createFileRoute("/contato")({
   head: () => ({
     meta: [
-      { title: "Contato — Fale pelo WhatsApp | Lukas Tráfego Pro" },
+      { title: "Contato — Fale pelo WhatsApp | Jeri Tráfego" },
       {
         name: "description",
         content:
-          "Fale com a Lukas Tráfego Pro pelo WhatsApp e solicite orçamento de tráfego pago, cardápio digital ou criação de site.",
+          "Fale com a Jeri Tráfego pelo WhatsApp e solicite orçamento de tráfego pago, cardápio digital ou criação de site.",
       },
-      { property: "og:title", content: "Contato | Lukas Tráfego Pro" },
+      { property: "og:title", content: "Contato | Jeri Tráfego" },
       {
         property: "og:description",
         content: "Atendimento direto pelo WhatsApp. Escolha o serviço e inicie a conversa.",
