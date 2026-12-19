@@ -25,13 +25,13 @@ import { WhatsAppCta } from "@/components/site/WhatsAppCta";
 export const Route = createFileRoute("/trafego-pago")({
   head: () => ({
     meta: [
-      { title: "Gestão de Tráfego Pago — Google Ads e Meta Ads | Lukas Tráfego Pro" },
+      { title: "Gestão de Tráfego Pago — Google Ads e Meta Ads | Jeri Tráfego" },
       {
         name: "description",
         content:
           "Gestão profissional de tráfego pago com Google Ads e Meta Ads (Instagram e Facebook) para atrair clientes e gerar contatos no WhatsApp.",
       },
-      { property: "og:title", content: "Gestão de Tráfego Pago | Lukas Tráfego Pro" },
+      { property: "og:title", content: "Gestão de Tráfego Pago | Jeri Tráfego" },
       {
         property: "og:description",
         content: "Campanhas no Google, Instagram e Facebook planejadas para gerar contatos.",
