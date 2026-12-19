@@ -1,6 +1,0 @@
-Imagens locais do site Lukas Tráfego Pro.
-- brand-mark.png: símbolo da marca extraído do favicon já presente no projeto.
-- cardapio-digital.svg: ilustração vetorial substituta para a imagem de cardápio.
-- sites-profissionais.svg: ilustração vetorial substituta para a imagem de notebook/celular.
-
-As imagens originais cardapio-celular.jpg, sites-notebook-celular.jpg e a logo completa não vieram no ZIP enviado; vieram apenas arquivos JSON de referência a um armazenamento externo. Por isso, os dois visuais de serviço são ilustrações novas e não as fotografias originais.
