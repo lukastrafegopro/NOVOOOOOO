@@ -1,47 +1,17 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import {
-  ArrowRight,
-  ArrowUpRight,
-  Compass,
-  Globe,
-  LineChart,
-  MessageCircle,
-  Search,
-  ShieldCheck,
-  Smartphone,
-  Target,
-  Users,
-  UtensilsCrossed,
-} from "lucide-react";
+import { ArrowRight, ArrowUpRight, BarChart3, Check, Globe2, Search, Smartphone, Utensils } from "lucide-react";
 
-import { AdsDashboard } from "@/components/site/mockups";
-import { Reveal } from "@/components/site/Reveal";
-import {
-  CtaBand,
-  Eyebrow,
-  FeatureGrid,
-  Section,
-  SectionHeading,
-  Steps,
-} from "@/components/site/sections";
 import { WhatsAppCta } from "@/components/site/WhatsAppCta";
+import { Section } from "@/components/site/sections";
 import { Button } from "@/components/ui/button";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Jeri Tráfego — Tráfego pago, cardápios digitais e sites" },
-      {
-        name: "description",
-        content:
-          "Gestão de tráfego pago com Google Ads e Meta Ads, cardápios digitais para delivery e criação de sites profissionais. Solicite seu orçamento pelo WhatsApp.",
-      },
-      { property: "og:title", content: "Jeri Tráfego — Marketing digital que gera clientes" },
-      {
-        property: "og:description",
-        content:
-          "Tráfego pago, cardápios digitais e sites profissionais para levar mais clientes até o seu WhatsApp.",
-      },
+      { title: "Jeri Tráfego | Estratégia digital para negócios que querem crescer" },
+      { name: "description", content: "Tráfego pago, sites profissionais e cardápios digitais. Estratégia e execução para transformar presença digital em oportunidades reais." },
+      { property: "og:title", content: "Jeri Tráfego | Estratégia digital" },
+      { property: "og:description", content: "Marketing digital com estratégia, clareza e foco no crescimento do seu negócio." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -50,253 +20,92 @@ export const Route = createFileRoute("/")({
 });
 
 const SERVICES = [
-  {
-    icon: Search,
-    title: "Tráfego pago com Google Ads",
-    text: "Sua empresa aparece para quem já está procurando o que você vende, no momento da busca.",
-    to: "/trafego-pago",
-    topic: "trafego",
-  },
-  {
-    icon: Users,
-    title: "Tráfego pago com Meta Ads",
-    text: "Anúncios no Instagram e no Facebook para alcançar o público certo e gerar conversas.",
-    to: "/trafego-pago",
-    topic: "trafego",
-  },
-  {
-    icon: UtensilsCrossed,
-    title: "Cardápios digitais para delivery",
-    text: "Um cardápio bonito e fácil de usar, para o cliente escolher e pedir direto pelo celular.",
-    to: "/cardapios-digitais",
-    topic: "cardapio",
-  },
-  {
-    icon: Globe,
-    title: "Sites profissionais",
-    text: "Sites rápidos e elegantes para qualquer nicho, pensados para transformar visitas em contatos.",
-    to: "/criacao-de-sites",
-    topic: "sites",
-  },
-] as const;
+  { number: "01", icon: Search, title: "Tráfego pago", text: "Campanhas no Google, Instagram e Facebook para colocar sua empresa diante das pessoas certas.", detail: "Google Ads · Meta Ads", to: "/trafego-pago" },
+  { number: "02", icon: Globe2, title: "Criação de sites", text: "Sites profissionais que apresentam sua empresa com clareza e transformam visitas em conversas.", detail: "Sites institucionais · Landing pages", to: "/criacao-de-sites" },
+  { number: "03", icon: Utensils, title: "Cardápios digitais", text: "Uma experiência simples e bonita para seu cliente conhecer os produtos e fazer o pedido.", detail: "Delivery · Restaurantes · Pizzarias", to: "/cardapios-digitais" },
+];
+
+const STEPS = [
+  ["01", "Entendimento", "Conhecemos seu negócio, seu público e o que você precisa alcançar."],
+  ["02", "Planejamento", "Definimos prioridades e construímos uma estratégia adequada à sua realidade."],
+  ["03", "Execução", "Colocamos o projeto em prática com atenção ao visual e aos detalhes técnicos."],
+  ["04", "Evolução", "Acompanhamos o que está funcionando e identificamos os próximos ajustes."],
+];
 
 function Index() {
   return (
     <>
-      <section className="relative overflow-hidden px-5 pt-32 pb-24 lg:px-8 lg:pt-44 lg:pb-32">
-        <div className="bg-grid-fade absolute inset-0" />
-        <div className="glow-gold absolute -top-32 left-1/3 size-[32rem] opacity-25" />
-        <div className="relative mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-[1.05fr_1fr]">
-          <div>
-            <Eyebrow>Agência de marketing digital</Eyebrow>
-            <h1 className="mt-6 text-[2.6rem] leading-[1.05] font-extrabold text-balance sm:text-6xl lg:text-7xl">
-              Estratégia digital que leva <span className="text-brand-gradient">clientes</span> até
-              o seu negócio
+      <section className="home-hero">
+        <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 pb-20 pt-32 md:pt-40 lg:grid-cols-[1.1fr_.9fr] lg:px-8 lg:pb-28">
+          <div className="relative z-10">
+            <p className="eyebrow"><span className="eyebrow-line" /> ESTRATÉGIA DIGITAL & PERFORMANCE</p>
+            <h1 className="mt-7 max-w-3xl text-[2.85rem] leading-[1.04] font-semibold tracking-[-.055em] text-balance sm:text-6xl lg:text-[4.7rem]">
+              Seu negócio merece <span className="text-gold">crescer</span> com estratégia.
             </h1>
-            <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
-              Gestão de tráfego pago, cardápios digitais e sites profissionais para sua empresa ser
-              encontrada, gerar confiança e receber mais contatos pelo WhatsApp.
+            <p className="mt-7 max-w-xl text-lg leading-8 text-muted-foreground">
+              Ajudamos empresas a conquistar espaço no digital com tráfego pago, sites profissionais e experiências que facilitam a decisão de compra.
             </p>
-            <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <WhatsAppCta topic="geral">Solicitar orçamento</WhatsAppCta>
-              <Button asChild variant="outlineGold" size="xl">
-                <a href="#servicos">
-                  Conhecer serviços <ArrowRight />
-                </a>
-              </Button>
+            <div className="mt-9 flex flex-wrap items-center gap-3">
+              <WhatsAppCta topic="geral">Converse com um especialista <ArrowUpRight className="ml-2 size-4" /></WhatsAppCta>
+              <Button asChild variant="outline" size="xl"><a href="#servicos">Conheça o que fazemos</a></Button>
             </div>
-            <ul className="mt-10 flex flex-wrap gap-2.5 text-sm font-medium text-cream">
-              {["Google Ads", "Meta Ads", "Cardápios digitais", "Sites profissionais"].map((t) => (
-                <li key={t} className="rounded-full border border-border bg-surface/60 px-4 py-1.5">
-                  {t}
-                </li>
-              ))}
-            </ul>
+            <div className="mt-12 flex flex-wrap gap-x-8 gap-y-3 border-t border-border pt-6 text-sm font-medium text-muted-foreground">
+              <span>Estratégia sob medida</span><span>Atendimento próximo</span><span>Foco em resultado</span>
+            </div>
           </div>
-          <AdsDashboard className="mx-auto w-full max-w-xl lg:mr-0" />
+          <div className="hero-editorial relative">
+            <div className="hero-image-frame">
+              <img src="/images/sites-profissionais.svg" alt="Exemplo de site profissional em diferentes telas" />
+            </div>
+            <div className="hero-note">
+              <span className="hero-note-icon"><BarChart3 className="size-5" /></span>
+              <div><strong>Presença digital</strong><span>Planejada para gerar oportunidades.</span></div>
+            </div>
+            <span className="hero-index">JERI / 01</span>
+          </div>
+        </div>
+        <div className="hero-bottom"><div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-5 lg:px-8"><span className="text-xs font-semibold tracking-[.18em] text-muted-foreground uppercase">O digital trabalhando pelo seu negócio</span><span className="text-sm text-muted-foreground">Planejamento <b className="mx-2 text-gold">/</b> Criação <b className="mx-2 text-gold">/</b> Performance</span></div></div>
+      </section>
+
+      <Section id="servicos" className="section-light scroll-mt-20">
+        <div className="mx-auto max-w-7xl">
+          <div className="section-intro">
+            <div><p className="eyebrow"><span className="eyebrow-line" /> O QUE FAZEMOS</p><h2 className="section-title">Soluções digitais para <span>cada etapa</span> do seu crescimento.</h2></div>
+            <p className="section-copy">Da primeira impressão ao contato com o cliente, construímos uma presença digital que trabalha com intenção.</p>
+          </div>
+          <div className="service-list mt-14">
+            {SERVICES.map(({ number, icon: Icon, title, text, detail, to }) => (
+              <article key={number} className="service-row">
+                <span className="service-number">{number}</span>
+                <span className="service-icon"><Icon className="size-6" /></span>
+                <div className="min-w-0"><h3>{title}</h3><p>{text}</p><span className="service-detail">{detail}</span></div>
+                <Link to={to} className="service-link" aria-label={`Saiba mais sobre ${title}`}><ArrowUpRight className="size-6" /></Link>
+              </article>
+            ))}
+          </div>
+        </div>
+      </Section>
+
+      <section className="dark-panel">
+        <div className="mx-auto grid max-w-7xl gap-12 px-5 py-20 lg:grid-cols-[.85fr_1.15fr] lg:px-8 lg:py-28">
+          <div><p className="eyebrow eyebrow-on-dark"><span className="eyebrow-line" /> NOSSO JEITO DE TRABALHAR</p><h2 className="section-title section-title-light mt-6">Não é sobre fazer mais. É sobre fazer <span>o que faz sentido.</span></h2><p className="mt-6 max-w-md text-base leading-8 text-white/65">Cada negócio tem um momento, um público e um objetivo. Por isso, o trabalho começa entendendo o cenário antes de escolher as ferramentas.</p><div className="mt-9"><WhatsAppCta topic="geral" variant="default">Vamos conversar <ArrowUpRight className="ml-2 size-4" /></WhatsAppCta></div></div>
+          <div className="principles-grid">
+            <div><span>01</span><h3>Clareza</h3><p>Você entende o que está sendo feito, por que está sendo feito e quais são as prioridades.</p></div>
+            <div><span>02</span><h3>Estratégia</h3><p>As decisões partem dos objetivos do negócio, não de fórmulas prontas ou promessas vazias.</p></div>
+            <div><span>03</span><h3>Proximidade</h3><p>Comunicação direta, alinhamento constante e atenção ao que realmente importa para você.</p></div>
+            <div><span>04</span><h3>Evolução</h3><p>O trabalho não termina quando vai ao ar. Analisar e melhorar faz parte do processo.</p></div>
+          </div>
         </div>
       </section>
 
-      <Section id="servicos" className="scroll-mt-20">
-        <SectionHeading
-          eyebrow="Serviços"
-          title={
-            <>
-              Tudo o que seu negócio precisa para{" "}
-              <span className="text-brand-gradient">crescer no digital</span>
-            </>
-          }
-          text="Quatro frentes que trabalham juntas: atrair, apresentar e converter."
-        />
-        <div className="mt-14 grid gap-5 md:grid-cols-2">
-          {SERVICES.map(({ icon: Icon, title, text, to, topic }, i) => (
-            <Reveal key={title} delay={i * 70}>
-              <article className="card-premium group flex h-full flex-col rounded-3xl p-8 transition-transform duration-300 hover:-translate-y-1.5">
-                <div className="flex items-start justify-between">
-                  <span className="bg-brand-gradient flex size-14 items-center justify-center rounded-2xl text-primary-foreground shadow-glow">
-                    <Icon className="size-7" />
-                  </span>
-                  <ArrowUpRight className="size-6 text-muted-foreground transition-colors group-hover:text-gold" />
-                </div>
-                <h3 className="mt-7 text-2xl font-bold">{title}</h3>
-                <p className="mt-3 flex-1 text-lg leading-relaxed text-muted-foreground">{text}</p>
-                <div className="mt-7 flex flex-wrap items-center gap-3">
-                  <WhatsAppCta topic={topic} size="pill">
-                    Quero esse serviço
-                  </WhatsAppCta>
-                  <Button asChild variant="ghost" size="pill">
-                    <Link to={to}>
-                      Saiba mais <ArrowRight />
-                    </Link>
-                  </Button>
-                </div>
-              </article>
-            </Reveal>
-          ))}
+      <Section className="section-light">
+        <div className="mx-auto max-w-7xl">
+          <div className="section-intro"><div><p className="eyebrow"><span className="eyebrow-line" /> COMO FUNCIONA</p><h2 className="section-title">Um processo simples.<br/><span>Trabalho bem feito.</span></h2></div><p className="section-copy">Organização do início ao fim para que você saiba o que esperar em cada etapa.</p></div>
+          <div className="steps-editorial mt-16">{STEPS.map(([n, title, text]) => <div key={n} className="step-editorial"><span>{n}</span><h3>{title}</h3><p>{text}</p></div>)}</div>
         </div>
       </Section>
 
-      <Section className="bg-surface/30">
-        <div className="grid items-center gap-14 lg:grid-cols-2">
-          <Reveal>
-            <div className="relative mx-auto max-w-md">
-              <div className="glow-orange absolute inset-0 opacity-50" />
-              <img
-                src="/images/cardapio-digital.svg"
-                alt="Celular exibindo um cardápio digital de delivery com hambúrgueres e pizzas"
-                width={1152}
-                height={1440}
-                loading="lazy"
-                className="relative rounded-[2rem] border border-border shadow-card"
-              />
-            </div>
-          </Reveal>
-          <div>
-            <SectionHeading
-              align="left"
-              eyebrow="Cardápios digitais"
-              title="Seu delivery com cara de marca grande"
-              text="Fotos que dão fome, categorias organizadas e pedido enviado direto para o seu WhatsApp. Sem complicação para o cliente e sem bagunça para você."
-            />
-            <Reveal className="mt-8 flex flex-wrap gap-3">
-              <WhatsAppCta topic="cardapio">Quero meu cardápio digital</WhatsAppCta>
-              <Button asChild variant="outlineGold" size="xl">
-                <Link to="/cardapios-digitais">Ver detalhes</Link>
-              </Button>
-            </Reveal>
-          </div>
-        </div>
-
-        <div className="mt-24 grid items-center gap-14 lg:grid-cols-2">
-          <div className="lg:order-1">
-            <SectionHeading
-              align="left"
-              eyebrow="Criação de sites"
-              title="Um site que apresenta bem e vende melhor"
-              text="Design sob medida para o seu nicho, carregamento rápido e visual perfeito no celular e no computador, sempre com o caminho curto até o contato."
-            />
-            <Reveal className="mt-8 flex flex-wrap gap-3">
-              <WhatsAppCta topic="sites">Solicitar orçamento de site</WhatsAppCta>
-              <Button asChild variant="outlineGold" size="xl">
-                <Link to="/criacao-de-sites">Ver detalhes</Link>
-              </Button>
-            </Reveal>
-          </div>
-          <Reveal className="lg:order-2">
-            <div className="relative">
-              <div className="glow-gold absolute inset-0 opacity-40" />
-              <img
-                src="/images/sites-profissionais.svg"
-                alt="Notebook e celular exibindo um site profissional moderno"
-                width={1472}
-                height={1104}
-                loading="lazy"
-                className="relative rounded-[2rem] border border-border shadow-card"
-              />
-            </div>
-          </Reveal>
-        </div>
-      </Section>
-
-      <Section>
-        <SectionHeading
-          eyebrow="Como funciona"
-          title="Do primeiro contato ao crescimento"
-          text="Um processo simples e transparente, com você acompanhando cada etapa."
-        />
-        <Steps
-          items={[
-            {
-              title: "Conversa inicial",
-              text: "Você conta sobre o seu negócio e seus objetivos pelo WhatsApp.",
-            },
-            {
-              title: "Estratégia",
-              text: "Definimos o caminho certo: campanhas, cardápio, site ou a combinação deles.",
-            },
-            {
-              title: "Execução",
-              text: "Colocamos tudo no ar com cuidado em cada detalhe visual e técnico.",
-            },
-            {
-              title: "Acompanhamento",
-              text: "Analisamos, ajustamos e otimizamos para o resultado evoluir com o tempo.",
-            },
-          ]}
-        />
-      </Section>
-
-      <Section className="pt-0 lg:pt-0">
-        <SectionHeading
-          eyebrow="Por que a Jeri Tráfego"
-          title="Estratégia, clareza e foco no que importa"
-        />
-        <FeatureGrid
-          items={[
-            {
-              icon: Compass,
-              title: "Estratégia antes do anúncio",
-              text: "Cada ação começa pelo objetivo do seu negócio, não por fórmula pronta.",
-            },
-            {
-              icon: Target,
-              title: "Foco em contatos reais",
-              text: "Tudo é pensado para levar o visitante até uma conversa com você.",
-            },
-            {
-              icon: LineChart,
-              title: "Decisões com dados",
-              text: "Acompanhamento constante para investir no que funciona.",
-            },
-            {
-              icon: Smartphone,
-              title: "Perfeito no celular",
-              text: "Sites e cardápios feitos para a tela onde seu cliente está.",
-            },
-            {
-              icon: MessageCircle,
-              title: "Atendimento próximo",
-              text: "Comunicação direta e sem enrolação, pelo WhatsApp.",
-            },
-            {
-              icon: ShieldCheck,
-              title: "Transparência",
-              text: "Você entende o que está sendo feito e por quê.",
-            },
-          ]}
-        />
-      </Section>
-
-      <CtaBand
-        title={
-          <>
-            Pronto para atrair <span className="text-brand-gradient">mais clientes</span>?
-          </>
-        }
-        text="Chame no WhatsApp e conte o que o seu negócio precisa. O orçamento é sem compromisso."
-        topic="geral"
-        cta="Falar no WhatsApp"
-      />
+      <section className="contact-band"><div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 px-5 py-16 md:flex-row md:items-center lg:px-8 lg:py-20"><div><p className="eyebrow eyebrow-on-dark"><span className="eyebrow-line" /> PRÓXIMO PASSO</p><h2 className="mt-5 max-w-2xl text-3xl leading-tight font-semibold tracking-tight sm:text-5xl">Vamos construir o próximo capítulo do seu negócio?</h2><p className="mt-4 max-w-xl text-white/65">Conte um pouco sobre sua empresa. Vamos entender o cenário e conversar sobre o melhor caminho.</p></div><WhatsAppCta topic="geral" size="xl">Falar sobre meu projeto <ArrowRight className="ml-2 size-4" /></WhatsAppCta></div></section>
     </>
   );
 }
