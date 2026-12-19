@@ -60,7 +60,7 @@ function CriacaoDeSites() {
           <div className="relative">
             <div className="glow-gold absolute inset-0 opacity-50" />
             <img
-              src="https://www.zilliondesign.co.uk/assets/website-pHCKdQJS.jpg"
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=85"
               alt="Notebook e celular exibindo um site profissional moderno"
               width={1472}
               height={1104}
