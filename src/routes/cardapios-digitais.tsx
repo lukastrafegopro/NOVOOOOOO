@@ -14,13 +14,13 @@ import {
 export const Route = createFileRoute("/cardapios-digitais")({
   head: () => ({
     meta: [
-      { title: "Cardápio Digital para Delivery | Jeri Tráfego" },
+      { title: "Cardápio Digital para Delivery | Lukas Tráfego Pro" },
       {
         name: "description",
         content:
           "Criação de cardápios digitais profissionais para delivery: visual atraente, fácil de usar no celular e pedidos direto no WhatsApp.",
       },
-      { property: "og:title", content: "Cardápio Digital para Delivery | Jeri Tráfego" },
+      { property: "og:title", content: "Cardápio Digital para Delivery | Lukas Tráfego Pro" },
       {
         property: "og:description",
         content: "Um cardápio bonito, organizado e pronto para receber pedidos pelo celular.",
@@ -49,7 +49,7 @@ function CardapiosDigitais() {
           <div className="relative mx-auto max-w-sm">
             <div className="glow-orange absolute inset-0 opacity-60" />
             <img
-              src="/images/cardapio-digital.svg"
+              src="https://images.squarespace-cdn.com/content/v1/5fd0401f0e16dc7ec1b2c68d/82a87c41-49e9-41c9-b8e2-e9019e411add/EastwoodSummer-210.jpg?format=1000w"
               alt="Celular exibindo um cardápio digital de delivery com hambúrgueres e pizzas"
               width={1152}
               height={1440}
