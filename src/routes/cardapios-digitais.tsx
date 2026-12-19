@@ -49,7 +49,7 @@ function CardapiosDigitais() {
           <div className="relative mx-auto max-w-sm">
             <div className="glow-orange absolute inset-0 opacity-60" />
             <img
-              src="https://images.squarespace-cdn.com/content/v1/5fd0401f0e16dc7ec1b2c68d/82a87c41-49e9-41c9-b8e2-e9019e411add/EastwoodSummer-210.jpg?format=1000w"
+              src="https://images.unsplash.com/photo-1546549032-9571cd6b27df?auto=format&fit=crop&w=1200&q=85"
               alt="Celular exibindo um cardápio digital de delivery com hambúrgueres e pizzas"
               width={1152}
               height={1440}
