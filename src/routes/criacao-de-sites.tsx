@@ -14,13 +14,13 @@ import {
 export const Route = createFileRoute("/criacao-de-sites")({
   head: () => ({
     meta: [
-      { title: "Criação de Sites Profissionais | Lukas Tráfego Pro" },
+      { title: "Criação de Sites Profissionais | Jeri Tráfego" },
       {
         name: "description",
         content:
           "Desenvolvimento de sites profissionais para qualquer nicho: design sob medida, rápido, responsivo e focado em gerar contatos pelo WhatsApp.",
       },
-      { property: "og:title", content: "Criação de Sites Profissionais | Lukas Tráfego Pro" },
+      { property: "og:title", content: "Criação de Sites Profissionais | Jeri Tráfego" },
       {
         property: "og:description",
         content: "Sites modernos e rápidos, feitos para transformar visitantes em clientes.",
