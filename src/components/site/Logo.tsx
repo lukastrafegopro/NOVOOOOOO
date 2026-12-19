@@ -14,8 +14,8 @@ export function Logo({ className, eager = false }: { className?: string; eager?:
         className="h-10 w-10 shrink-0 object-contain"
       />
       <span className="flex flex-col leading-none">
-        <span className="text-sm font-extrabold tracking-tight text-foreground">LUKAS</span>
-        <span className="mt-1 text-[0.62rem] font-bold tracking-[0.16em] text-gold">TRÁFEGO PRO</span>
+        <span className="text-sm font-extrabold tracking-tight text-foreground">JERI</span>
+        <span className="mt-1 text-[0.62rem] font-bold tracking-[0.16em] text-gold">TRÁFEGO</span>
       </span>
     </span>
   );
