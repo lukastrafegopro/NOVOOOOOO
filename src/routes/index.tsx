@@ -55,7 +55,7 @@ function Index() {
           </div>
           <div className="hero-editorial relative">
             <div className="hero-image-frame">
-              <img src="https://www.zilliondesign.co.uk/assets/website-pHCKdQJS.jpg" alt="Exemplo de site profissional em diferentes telas" />
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=85" alt="Exemplo de site profissional em diferentes telas" />
             </div>
             <div className="hero-note">
               <span className="hero-note-icon"><BarChart3 className="size-5" /></span>
