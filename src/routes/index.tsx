@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, ArrowUpRight, BarChart3, Check, Globe2, Search, Smartphone, Utensils } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BarChart3, Globe2, Search, Smartphone, Utensils } from "lucide-react";
 
 import { WhatsAppCta } from "@/components/site/WhatsAppCta";
 import { Section } from "@/components/site/sections";
