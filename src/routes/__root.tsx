@@ -83,14 +83,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Jeri Tráfego" },
+      { title: "Lukas Tráfego Pro" },
       {
         name: "description",
         content:
           "Gestão de tráfego pago, cardápios digitais para delivery e criação de sites profissionais.",
       },
-      { name: "author", content: "Jeri Tráfego" },
-      { property: "og:title", content: "Jeri Tráfego" },
+      { name: "author", content: "Lukas Tráfego Pro" },
+      { property: "og:title", content: "Lukas Tráfego Pro" },
       {
         property: "og:description",
         content:
