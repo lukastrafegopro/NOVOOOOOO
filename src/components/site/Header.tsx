@@ -21,7 +21,7 @@ export function Header() {
   return (
     <header className={cn("site-header", scrolled && "site-header-scrolled")}>
       <div className="mx-auto flex h-[82px] max-w-7xl items-center justify-between gap-5 px-5 lg:px-8">
-        <Link to="/" aria-label="Jeri Tráfego — início" className="shrink-0"><Logo eager className="h-10 sm:h-11" /></Link>
+        <Link to="/" aria-label="Lukas Tráfego Pro — início" className="shrink-0"><Logo eager className="h-10 sm:h-11" /></Link>
         <nav aria-label="Principal" className="hidden items-center gap-7 lg:flex">
           {NAV_ITEMS.map((item) => <Link key={item.to} to={item.to} activeOptions={{ exact: true }} className="site-nav-link">{item.label}</Link>)}
         </nav>
