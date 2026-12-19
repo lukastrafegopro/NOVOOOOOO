@@ -49,8 +49,8 @@ function CardapiosDigitais() {
           <div className="relative mx-auto max-w-sm">
             <div className="glow-orange absolute inset-0 opacity-60" />
             <img
-              src="https://images.unsplash.com/photo-1546549032-9571cd6b27df?auto=format&fit=crop&w=1200&q=85"
-              alt="Celular exibindo um cardápio digital de delivery com hambúrgueres e pizzas"
+              src="/images/cardapio-lij-pizzaria.jpg"
+              alt="Cardápio digital de pizzaria exibido em um smartphone sobre uma mesa clara"
               width={1152}
               height={1440}
               fetchPriority="high"
