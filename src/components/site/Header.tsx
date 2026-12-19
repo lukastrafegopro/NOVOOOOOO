@@ -30,7 +30,7 @@ export function Header() {
       )}
     >
       <div className="mx-auto flex h-18 max-w-7xl items-center justify-between gap-4 px-5 lg:px-8">
-        <Link to="/" aria-label="Lukas Tráfego Pro — início" className="shrink-0">
+        <Link to="/" aria-label="Jeri Tráfego — início" className="shrink-0">
           <Logo eager className="h-10 sm:h-12" />
         </Link>
 
